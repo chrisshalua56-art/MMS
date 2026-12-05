@@ -1,0 +1,13 @@
+{
+    "require": {
+        "africastalking/africastalking": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Core\\": "core/",
+            "App\\Controllers\\": "app/controllers/",
+            "App\\Models\\": "app/models/",
+            "App\\Services\\": "app/services/"
+        }
+    }
+}

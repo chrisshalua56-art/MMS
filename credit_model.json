@@ -1,0 +1,120 @@
+{
+    "engine": "PHP Balanced LogisticRegression (L2 + log1p)",
+    "trained_at": "2026-12-05 06:48:20",
+    "samples_total": 207,
+    "samples_train": 164,
+    "samples_val": 43,
+    "class_balance": {
+        "performing": 146,
+        "defaulted": 61
+    },
+    "class_weights": {
+        "performing": 0.707,
+        "defaulted": 1.708
+    },
+    "decision_threshold": 0.55,
+    "features": [
+        "monthly_income",
+        "loan_amount",
+        "debt_to_income",
+        "savings_balance",
+        "savings_to_loan",
+        "term_months",
+        "kyc_verified",
+        "past_late_ratio"
+    ],
+    "log_features": [
+        "monthly_income",
+        "loan_amount",
+        "savings_balance"
+    ],
+    "means": {
+        "monthly_income": 13.87116,
+        "loan_amount": 14.28794,
+        "debt_to_income": 0.37466,
+        "savings_balance": 13.14973,
+        "savings_to_loan": 0.66317,
+        "term_months": 13.04268,
+        "kyc_verified": 0.79268,
+        "past_late_ratio": 0.26165
+    },
+    "stds": {
+        "monthly_income": 0.72403,
+        "loan_amount": 0.75402,
+        "debt_to_income": 0.76109,
+        "savings_balance": 1.36991,
+        "savings_to_loan": 1.50285,
+        "term_months": 7.71785,
+        "kyc_verified": 0.40538,
+        "past_late_ratio": 0.28639
+    },
+    "weights": {
+        "monthly_income": -0.58634,
+        "loan_amount": 0.60492,
+        "debt_to_income": 0.69065,
+        "savings_balance": -0.07722,
+        "savings_to_loan": -0.18206,
+        "term_months": -0.04752,
+        "kyc_verified": 0.08529,
+        "past_late_ratio": 0.50841
+    },
+    "bias": -0.22557,
+    "feature_importance": {
+        "debt_to_income": 24.8,
+        "loan_amount": 21.7,
+        "monthly_income": 21.1,
+        "past_late_ratio": 18.3,
+        "savings_to_loan": 6.5,
+        "kyc_verified": 3.1,
+        "savings_balance": 2.8,
+        "term_months": 1.7
+    },
+    "metrics": {
+        "accuracy": 76.7,
+        "precision": 60,
+        "recall": 69.2,
+        "f1_score": 64.3,
+        "roc_auc": 79.7,
+        "ks_statistic": 52.6,
+        "brier_score": 0.183,
+        "log_loss": 0.5392,
+        "threshold": 0.55,
+        "cv": {
+            "folds": 5,
+            "mean_auc": 78.8,
+            "mean_f1": 62.6
+        },
+        "confusion_matrix": {
+            "tp": 9,
+            "fp": 6,
+            "tn": 24,
+            "fn": 4
+        }
+    },
+    "history": [
+        {
+            "trained_at": "2026-12-05 06:18:27",
+            "samples": 200,
+            "accuracy": 78,
+            "f1_score": 66.7,
+            "roc_auc": 80.7,
+            "engine": "PHP Balanced LogisticRegression (L2 + log1p)"
+        },
+        {
+            "trained_at": "2026-12-05 06:20:01",
+            "samples": 200,
+            "accuracy": 78,
+            "f1_score": 66.7,
+            "roc_auc": 80.7,
+            "engine": "PHP Balanced LogisticRegression (L2 + log1p)"
+        },
+        {
+            "trained_at": "2026-12-05 06:48:20",
+            "samples": 207,
+            "accuracy": 76.7,
+            "f1_score": 64.3,
+            "roc_auc": 79.7,
+            "engine": "PHP Balanced LogisticRegression (L2 + log1p)"
+        }
+    ]
+}

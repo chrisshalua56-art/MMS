@@ -1,0 +1,12 @@
+[
+    {
+        "filename": "backup_2026-12-05_06-48-21_ai_c958b915.sql",
+        "created_at": "2026-12-05 06:48:21",
+        "reason": "Initial Verified Portfolio Baseline",
+        "tables": 23,
+        "total_rows": 343,
+        "size_kb": 64.75,
+        "sha256": "84542bb86a08bb20123c8b9217d6421c9d53e1edfd993b7e3022035f1d93461f",
+        "pruned": 0
+    }
+]
